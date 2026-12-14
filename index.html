@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BursBul – Sana uygun bursu bul</title>
+  <meta name="description" content="BursBul, eğitim bilgilerini ve durumunu bursların şartlarıyla karşılaştırır; yalnızca başvurabileceğin bursları gösterir.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-head" class="site-head"></header>
+
+  <main id="icerik">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Sana uygun bursu bul, uygun olmayanları eleyelim.</h1>
+          <p class="lead">BursBul; eğitim durumunu, ortalamanı, ilini ve gelir aralığını bursların şartlarıyla tek tek karşılaştırır. Başvurabileceğin bursları, nedenleriyle birlikte gösterir.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="profil.html">Profilini oluştur</a>
+            <a class="btn" href="burslar.html">Tüm bursları gör</a>
+          </div>
+          <p class="hero-fine">Hesap gerekmez. Profil yaklaşık 2 dakikada tamamlanır.</p>
+        </div>
+
+        <form class="matcher" id="matcher" aria-labelledby="m-title" onsubmit="return false">
+          <h2 id="m-title">Dene: kaç burs sana uygun?</h2>
+          <div class="m-row">
+            <div class="m-top"><label for="m-gpa">Not ortalaman (4'lük)</label><output id="m-gpa-out" for="m-gpa">2,80</output></div>
+            <input id="m-gpa" type="range" min="1.8" max="4" step="0.05" value="2.8">
+          </div>
+          <div class="m-row">
+            <label for="m-income">Aylık hane gelirin</label>
+            <select id="m-income"></select>
+          </div>
+          <div class="m-row">
+            <label for="m-field">Bölüm alanın</label>
+            <select id="m-field"></select>
+          </div>
+          <div class="m-row">
+            <label for="m-city">Memleket veya ikamet ilin</label>
+            <select id="m-city"></select>
+          </div>
+          <div class="m-count" aria-live="polite">
+            <span class="num"><mark id="m-num">0</mark></span>
+            <span id="m-text">burs şartlarına uyuyor</span>
+          </div>
+          <ul class="m-list" id="m-list"></ul>
+          <p class="hint m-more" id="m-note">Örnek veri üzerinde canlı eşleştirme. Lisans öğrencisi olarak hesaplanır.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section alt" id="nasil">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Üç adımda uygun burslarına ulaş</h2>
+        </div>
+        <ol class="steps">
+          <li><h3>Profilini oluştur</h3><p>Eğitim durumun, ortalaman, ilin ve gelir aralığın. İstemediğin soruyu atlayabilirsin.</p></li>
+          <li><h3>Eşleşmeleri gör</h3><p>Her bursun şartını senin bilgilerinle karşılaştırırız. Neden uygun ya da uygun olmadığını açıkça görürsün.</p></li>
+          <li><h3>Başvur</h3><p>Son başvuru tarihini ve gereken belgeleri görüp kurumun kendi başvuru sayfasına geçersin.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div>
+          <h2>Neden uygun olduğunu, neden olmadığını da söyleriz</h2>
+          <p class="muted" style="margin-top:14px;max-width:46ch">Burs listesinde "uygun" yazan bir sonuç görmek yetmez; hangi şartı sağlayıp hangisini sağlamadığını bilmen gerekir. Ortalaman bir bursun şartının biraz altında kalıyorsa onu da "neredeyse uygun" diye işaretleriz; ne kadar yaklaştığını görürsün.</p>
+        </div>
+        <div class="paper" aria-labelledby="ex-title">
+          <h3 id="ex-title"></h3>
+          <p class="muted" id="ex-sub" style="margin:4px 0 8px"></p>
+          <ul class="checklist" id="ex-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Bugün burslar, sonra öğrencinin tüm fırsatları</h2>
+          <p>BursBul'u yalnızca burs listesi olarak görmüyoruz. Aynı profille eşleşecek diğer fırsatlar da sırayla eklenecek.</p>
+        </div>
+        <ul class="roadmap">
+          <li class="now"><b>Burslar</b><span class="badge now">Şimdi</span></li>
+          <li><b>Stajlar</b><span class="badge">Planlanıyor</span></li>
+          <li><b>Yarışmalar</b><span class="badge">Planlanıyor</span></li>
+          <li><b>Hibeler</b><span class="badge">Planlanıyor</span></li>
+          <li><b>Değişim programları</b><span class="badge">Planlanıyor</span></li>
+          <li><b>Eğitim etkinlikleri</b><span class="badge">Planlanıyor</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="sss">
+      <div class="wrap narrow">
+        <div class="section-head"><h2>Sık sorulan sorular</h2></div>
+        <details>
+          <summary>Profilim nerede saklanıyor?</summary>
+          <p>Bu sürümde profilin yalnızca kullandığın cihazdaki tarayıcında saklanır; sunucuya gönderilmez. Tarayıcı verilerini silersen profilin de silinir. İstediğin zaman "Profilimi düzenle" sayfasından değiştirebilir ya da silebilirsin.</p>
+        </details>
+        <details>
+          <summary>Gelir ve özel durum bilgilerini vermek zorunda mıyım?</summary>
+          <p>Hayır. Cevaplamadığın şart "bilgi eksik" sayılır. Bu durumda burs senin için uygun olabilir diye gösterilir ve eksik bilgi ayrıca belirtilir.</p>
+        </details>
+        <details>
+          <summary>Burs bilgileri güncel mi?</summary>
+          <p>Şu an gösterilen burslar ve kurumlar örnek (kurgusal) veridir. Gerçek veride her bursun kaynak bağlantısını ve son güncellenme tarihini göstereceğiz. Başvurmadan önce şartları kurumun kendi sayfasından kontrol etmelisin.</p>
+        </details>
+        <details>
+          <summary>Başvuruyu BursBul üzerinden mi yapıyorum?</summary>
+          <p>Hayır. BursBul sana uygun bursu bulur ve başvuru için gerekenleri gösterir; başvuruyu bursu veren kurumun kendi sayfasında yaparsın.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2>Profilini oluştur, uygun burslarını gör</h2>
+            <p>2 dakikanı alır, hesap gerekmez.</p>
+          </div>
+          <a class="btn btn-primary" href="profil.html">Profilini oluştur</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-foot" class="site-foot"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/match.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
